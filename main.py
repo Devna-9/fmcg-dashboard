@@ -25,6 +25,7 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import roc_curve, auc, confusion_matrix, classification_report
 from sklearn.preprocessing import StandardScaler
 import statsmodels.api as sm
+from collections import Counter
 
 # Ensure NLTK data is downloaded
 nltk.download('stopwords', quiet=True)
